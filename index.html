@@ -189,13 +189,15 @@
 
     /* Case studies */
     .cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
-    .case { border: 1px dashed var(--muted); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+    .case { border: 1px solid var(--ink); padding: 28px; display: flex; flex-direction: column; gap: 18px; background: #fbfbf9; }
     .case-top { display: flex; justify-content: space-between; gap: 12px; }
-    .case h3 { font-size: 24px; line-height: 1.2; color: var(--muted); }
+    .case h3 {
+      font-stretch: 112%; font-weight: 800; color: var(--accent);
+      font-size: clamp(24px, 2.6vw, 32px); line-height: 1.12; letter-spacing: -0.02em;
+    }
     .case dl { display: grid; grid-template-columns: 9.5em 1fr; gap: 10px 16px; font-size: 15px; }
     .case dt { font-family: var(--mono); font-size: 12px; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
-    .case dd { color: var(--muted); }
-    .placeholder { background: repeating-linear-gradient(90deg, var(--rule) 0 6px, transparent 6px 10px); height: 1px; margin-top: 12px; }
+    .case dl { border-top: 1px solid var(--rule); padding-top: 18px; }
 
     /* Contact */
     .contact { padding: 96px 0; border-top: 1px solid var(--ink); }
@@ -393,39 +395,35 @@ Balance  :  28,400.00    Credit limit :  25,000.00
       <div class="wrap">
         <div class="block-head">
           <h2>Case studies</h2>
-          <p>Write-ups of recent projects are on their way.</p>
+          <p>Two recent projects, and the time each one now saves.</p>
         </div>
         <div class="cases">
-          <!-- CASE STUDY 1: replace the placeholder text below -->
           <article class="case">
             <div class="case-top">
               <span class="label">Case 01</span>
-              <span class="label">Sector</span>
+              <span class="label">Pegasus Opera 3 · Claude</span>
             </div>
-            <h3>Case study title</h3>
+            <h3>Faster, more accurate auction bids for Jarvis Tech</h3>
             <dl>
-              <dt>Client</dt><dd>Client name</dd>
-              <dt>Systems</dt><dd>Systems connected</dd>
-              <dt>Problem</dt><dd>One or two sentences on what the client needed.</dd>
-              <dt>Result</dt><dd>One or two sentences on the outcome, with a number if possible.</dd>
+              <dt>Client</dt><dd>Jarvis Tech</dd>
+              <dt>Systems</dt><dd>Pegasus Opera 3 accounts system</dd>
+              <dt>Problem</dt><dd>Researching prices before bidding at auction took two days every week.</dd>
+              <dt>Result</dt><dd>We connected Claude to their accounts system. Claude finds the sale prices of the closest comparable products and suggests a more accurate bid than before. The research now takes under 30 minutes.</dd>
             </dl>
-            <div class="placeholder" aria-hidden="true"></div>
           </article>
 
-          <!-- CASE STUDY 2: replace the placeholder text below -->
           <article class="case">
             <div class="case-top">
               <span class="label">Case 02</span>
-              <span class="label">Sector</span>
+              <span class="label">Supabase</span>
             </div>
-            <h3>Case study title</h3>
+            <h3>Incident analysis without waiting for engineers at InsureVision</h3>
             <dl>
-              <dt>Client</dt><dd>Client name</dd>
-              <dt>Systems</dt><dd>Systems connected</dd>
-              <dt>Problem</dt><dd>One or two sentences on what the client needed.</dd>
-              <dt>Result</dt><dd>One or two sentences on the outcome, with a number if possible.</dd>
+              <dt>Client</dt><dd>InsureVision</dd>
+              <dt>Systems</dt><dd>Supabase database</dd>
+              <dt>Problem</dt><dd>Non-technical staff needed to analyse incidents, but had to wait for software engineers to produce reports.</dd>
+              <dt>Result</dt><dd>Staff now ask an AI assistant questions about the database directly. They spot anomalies in minutes instead of waiting hours for a report.</dd>
             </dl>
-            <div class="placeholder" aria-hidden="true"></div>
           </article>
         </div>
       </div>
